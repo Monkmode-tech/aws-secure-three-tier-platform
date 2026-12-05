@@ -97,7 +97,7 @@ Full diagram, request path, and failure modes: [docs/architecture.md](docs/archi
 
 ## Results
 
-> Measured on a live deployment; raw outputs are in [`docs/evidence`](docs/evidence).
+> Status: Built and tested in Continuous integration (CI); live deployment and measurements in progress.
 
 | Measure | Result |
 |---------|--------|
