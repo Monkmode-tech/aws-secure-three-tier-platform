@@ -77,28 +77,7 @@ passed the database password as plain text. This repo is the hardened rebuild.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    user(["Users"]) -->|"HTTPS"| alb
-    waf["AWS WAF"] -. "protects" .- alb
-    subgraph vpc["VPC, 3 Availability Zones"]
-        subgraph pub["Public subnets"]
-            alb["ALB<br/>TLS 1.3/1.2"]
-            nat["NAT gateway"]
-        end
-        subgraph app["Private app subnets"]
-            ecs["ECS Fargate<br/>WordPress, 2-6 tasks"]
-        end
-        subgraph data["Isolated data subnets"]
-            rds[("RDS MariaDB<br/>Multi-AZ")]
-        end
-    end
-    alb -->|"ALB SG only"| ecs
-    ecs -->|"app SG only"| rds
-    ecs --> nat --> net(("Internet"))
-    sm["Secrets Manager"] -. "creds at task start" .-> ecs
-    ecs -. "logs/metrics" .-> cw["CloudWatch alarms"] --> sns["SNS email"]
-```
+![Secure three-tier platform architecture on AWS](docs/images/architecture.drawio.svg)
 
 Full diagram, request path, and failure modes: [docs/architecture.md](docs/architecture.md)
 
