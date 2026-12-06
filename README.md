@@ -5,31 +5,6 @@
 ![AWS](https://img.shields.io/badge/AWS-ECS%20%7C%20RDS%20%7C%20WAF%20%7C%20KMS-FF9900?logo=amazonwebservices)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**AWS services used**
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/vpc.svg" width="40" height="40" alt="VPC"><br><sub>VPC</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/elb.svg" width="40" height="40" alt="Elastic Load Balancing"><br><sub>Elastic Load Balancing</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/ecs.svg" width="40" height="40" alt="ECS"><br><sub>ECS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/fargate.svg" width="40" height="40" alt="Fargate"><br><sub>Fargate</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/rds.svg" width="40" height="40" alt="RDS"><br><sub>RDS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/waf.svg" width="40" height="40" alt="WAF"><br><sub>WAF</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/route53.svg" width="40" height="40" alt="Route 53"><br><sub>Route 53</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/certificate-manager.svg" width="40" height="40" alt="Certificate Manager"><br><sub>Certificate Manager</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/secrets-manager.svg" width="40" height="40" alt="Secrets Manager"><br><sub>Secrets Manager</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/s3.svg" width="40" height="40" alt="S3"><br><sub>S3</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/sns.svg" width="40" height="40" alt="SNS"><br><sub>SNS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/app-auto-scaling.svg" width="40" height="40" alt="Application Auto Scaling"><br><sub>Application Auto Scaling</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/budgets.svg" width="40" height="40" alt="Budgets"><br><sub>Budgets</sub></td>
-  </tr>
-</table>
-
 **Roles this project supports:** Cloud Engineer · Cloud Security Engineer · Solutions Architect · DevOps Engineer
 
 ## In plain terms (2-minute read)
