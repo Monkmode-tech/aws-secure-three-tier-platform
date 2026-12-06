@@ -1,6 +1,10 @@
 # Architecture
 
-## Diagram
+![Secure three-tier platform architecture on AWS](images/architecture.drawio.svg)
+
+The diagram is an editable draw.io file: open `docs/images/architecture.drawio.svg` in diagrams.net or the VS Code Draw.io extension.
+
+## Detailed request flow
 
 ```mermaid
 flowchart LR
